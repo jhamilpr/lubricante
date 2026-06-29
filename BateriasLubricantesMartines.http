@@ -1,0 +1,6 @@
+@BateriasLubricantesMartines_HostAddress = http://localhost:5047
+
+GET {{BateriasLubricantesMartines_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
